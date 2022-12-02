@@ -1,11 +1,11 @@
 Welcome to the repositories- wiki!
 
-Using Gaussian elimination:
+**Gaussian elimination**<br>
 https://github.com/RoyRoden/PerspectiveProjection.git
 
 
 
-Other:
+### General / Programming
 https://rosettacode.org/wiki/Rosetta_Code
 
 
